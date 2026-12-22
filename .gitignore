@@ -1,0 +1,11 @@
+.venv
+__pycache__
+.DS_Store
+
+vocab.json
+model.safetensors
+*.tmp*
+
+log
+CuteChess
+CuteChess.AppImage
