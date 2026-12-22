@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+title: 'PlyGPT: a GPT-style language model for chess'
+message: >-
+  If you use this software, please cite it using the
+  metadata from this file.
+type: software
+authors:
+  - given-names: Antonio
+    family-names: Pelusi
+    email: antoniopelusi2000@gmail.com
+    orcid: 'https://orcid.org/0009-0006-0807-4364'
+repository-code: 'https://github.com/antoniopelusi/plygpt'
+abstract: >-
+  A decoder-only causal language model built from scratch in
+  PyTorch to play chess. Games are tokenized as sequences of
+  SAN moves, one token per move, and the network predicts the
+  next move; a legal-move mask guarantees rule-compliant play.
+keywords:
+  - chess
+  - language model
+  - transformer
+  - pytorch
+  - uci
+license: Apache-2.0
+version: 1.0.0
+date-released: '2026'
